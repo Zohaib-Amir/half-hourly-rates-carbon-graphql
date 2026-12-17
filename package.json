@@ -1,0 +1,28 @@
+{
+  "name": "half-hourly-rates-carbon-graphql",
+  "version": "0.1.0",
+  "description": "GraphQL schema joining public half-hourly electricity unit rates with regional carbon intensity forecasts",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "calls": "tsx scripts/calls.ts",
+    "start": "tsx src/server.ts",
+    "record": "tsx scripts/record.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "dataloader": "2.2.3",
+    "graphql": "17.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

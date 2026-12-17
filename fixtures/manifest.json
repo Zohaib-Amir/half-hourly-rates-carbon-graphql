@@ -1,0 +1,194 @@
+{
+  "recordedAt": "2026-12-16T23:14:31.804Z",
+  "about": "Responses recorded by scripts/record.ts from the public Octopus Energy REST API and the NESO Carbon Intensity API (CC BY 4.0). Historical sample data, not current prices.",
+  "responses": {
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01.json"
+    },
+    "https://api.octopus.energy/v1/industry/grid-supply-points/": {
+      "status": 200,
+      "file": "octopus/industry_grid-supply-points.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-A/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-A_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-03-29T00:00Z/2026-03-29T23:00Z": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-03-29T00_00Z_2026-03-29T23_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-F/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-F_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-E/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-E_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-D/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-D_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-C/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-C_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-L/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-L_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-J/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-J_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-N/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-N_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-M/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-M_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-G/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-G_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-K/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-K_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-P/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-P_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-H/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-H_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-B/standard-unit-rates/?period_from=2026-03-29T00:00:00Z&period_to=2026-03-29T23:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-B_2026-03-29T00_00_00Z_2026-03-29T23_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-L/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-L_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-N/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-N_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-C/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-C_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-J/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-J_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-K/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-K_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-A/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-A_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-B/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-B_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-M/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-M_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-E/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-E_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-G/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-G_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-P/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-P_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-H/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-H_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-F/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-F_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.octopus.energy/v1/products/AGILE-24-10-01/electricity-tariffs/E-1R-AGILE-24-10-01-D/standard-unit-rates/?period_from=2026-10-24T23:00:00Z&period_to=2026-10-26T00:00:00Z": {
+      "status": 200,
+      "file": "octopus/products_AGILE-24-10-01_E-1R-AGILE-24-10-01-D_2026-10-24T23_00_00Z_2026-10-26T00_00_00Z.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/1": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_1.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/10": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_10.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/6": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_6.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/7": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_7.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/9": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_9.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/5": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_5.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/11": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_11.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/2": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_2.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/4": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_4.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/14": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_14.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/13": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_13.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/3": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_3.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/8": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_8.json"
+    },
+    "https://api.carbonintensity.org.uk/regional/intensity/2026-10-24T23:00Z/2026-10-26T00:00Z/regionid/12": {
+      "status": 200,
+      "file": "carbonintensity/regional_intensity_2026-10-24T23_00Z_2026-10-26T00_00Z_regionid_12.json"
+    },
+    "https://api.octopus.energy/v1/products/NOT-A-PRODUCT/": {
+      "status": 404,
+      "file": "octopus/products_NOT-A-PRODUCT.json"
+    }
+  }
+}
